@@ -1,0 +1,11 @@
+Brand,Model,Price,Processor,RAM,Storage,GPU,Display,Weight,Type
+Lenovo,LOQ i5 HX RTX3050,75000,i5 HX,16,512,RTX 3050,15.6,2.4,Student
+HP,Victus i5 RTX3050,82000,i5 13th Gen,16,512,RTX 3050,15.6,2.3,Student
+Lenovo,LOQ i7 RTX4060,110000,i7 HX,24,512,RTX 4060,15.6,2.5,Student
+ASUS,TUF F15 RTX3050,78000,i5 12th Gen,16,512,RTX 3050,15.6,2.2,Student
+Dell,Inspiron 14,65000,i5 13th Gen,16,512,Integrated,14,1.6,Office
+HP,Pavilion 14,70000,i5 13th Gen,16,512,Integrated,14,1.5,Office
+Lenovo,ThinkPad E14,72000,i5 12th Gen,16,512,Integrated,14,1.7,Office
+ASUS,VivoBook 15,60000,i5 12th Gen,16,512,Integrated,15.6,1.8,Teacher
+Acer,Aspire 5,58000,i5 12th Gen,16,512,Integrated,15.6,1.7,Teacher
+HP,15s i5,55000,i5 11th Gen,16,512,Integrated,15.6,1.75,Teacher
